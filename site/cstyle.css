@@ -1,0 +1,15 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(45deg, violet, royalblue);
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.762);
+    padding: 25px;
+    margin: 60px auto;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.25);
+}

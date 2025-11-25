@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Seu Currículo</title>
+    <link rel="stylesheet" href="cstyle.css">
+</head>
+<body>
+    
+<div class="container">
+    <h2>Currículo Gerado</h2>
+
+    <div class="result">
+        <p><strong>Nome:</strong> <span id="nome"></span></p>
+        <p><strong>Idade:</strong> <span id="idade"></span></p>
+        <p><strong>Telefone:</strong> <span id="telefone"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Endereço:</strong> <span id="endereco"></span></p>
+        <p><strong>Habilidades:</strong> <span id="habilidades"></span></p>
+        <p><strong>Experiência:</strong> <span id="experiencia"></span></p>
+
+            <div class="caixa"></div>
+    </div>
+</div>
+<script>
+  
+    const campos = [
+        "nome",
+        "idade",
+        "telefone",
+        "email",
+        "endereco",
+        "habilidades",
+        "experiencia"
+    ];
+
+    campos.forEach(c => {
+        document.getElementById(c).innerText = localStorage.getItem(c);
+    });
+</script>
+
+</body>
+</html>

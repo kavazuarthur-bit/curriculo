@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Criar Currículo</title>
+    <link rel="stylesheet" href="dstyle.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Montar Currículo</h1>
+
+    <input id="nome" type="text" placeholder="Seu nome">
+    <input id="idade" type="text" placeholder="Idade">
+    <input id="telefone" type="text" placeholder="Telefone">
+    <input id="email" type="email" placeholder="E-mail">
+    <input id="endereco" type="text" placeholder="Endereço">
+    <input id="habilidades" type="text" placeholder="Habilidades">
+    <input id="experiencia" type="text" placeholder="Experiência">
+
+    <button onclick="salvar()">Gerar Currículo</button>
+
+</div>
+
+<script>
+    function salvar() {
+
+        
+        const campos = [
+            "nome",
+            "idade",
+            "telefone",
+            "email",
+            "endereco",
+            "habilidades",
+            "experiencia"
+        ];
+
+       
+        campos.forEach(c => {
+            const valor = document.getElementById(c).value;
+            localStorage.setItem(c, valor);
+        });
+
+     
+        window.location.href = "final.html";
+    }
+</script>
+
+</body>
+</html>
